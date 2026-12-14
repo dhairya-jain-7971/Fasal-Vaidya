@@ -1,0 +1,238 @@
+{
+  "_notice": "SAMPLE DATA. Doses are typical label/package-of-practice values and MUST be verified against ICAR / state agricultural university recommendations and translations reviewed by native speakers before any farmer relies on them.",
+  "diseases": [
+    {
+      "id": "tomato_early_blight", "crop": "tomato", "label": "Tomato___Early_blight",
+      "name": {"en": "Early blight", "hi": "अगेती झुलसा (अर्ली ब्लाइट)", "kn": "ಆರಂಭಿಕ ಎಲೆ ಅಂಗಮಾರಿ", "mr": "लवकर येणारा करपा"},
+      "symptoms": {
+        "en": "Brown spots with rings on older leaves, yellow patch around spots, leaves dry and fall.",
+        "hi": "पुरानी पत्तियों पर छल्लेदार भूरे धब्बे, धब्बों के चारों ओर पीलापन, पत्तियाँ सूखकर गिरती हैं।",
+        "kn": "ಹಳೆಯ ಎಲೆಗಳ ಮೇಲೆ ಉಂಗುರದಂತಹ ಕಂದು ಚುಕ್ಕೆಗಳು, ಸುತ್ತ ಹಳದಿ ಬಣ್ಣ, ಎಲೆಗಳು ಒಣಗಿ ಉದುರುತ್ತವೆ.",
+        "mr": "जुन्या पानांवर रिंगसारखे तपकिरी डाग, भोवती पिवळसरपणा, पाने सुकून गळतात."
+      },
+      "keywords": {
+        "en": ["brown", "spots", "rings", "older", "yellow", "dry"],
+        "hi": ["भूरे", "धब्बे", "छल्ले", "पीला", "सूख"],
+        "kn": ["ಕಂದು", "ಚುಕ್ಕೆ", "ಉಂಗುರ", "ಹಳದಿ", "ಒಣಗ"],
+        "mr": ["तपकिरी", "डाग", "रिंग", "पिवळ", "सुक"]
+      },
+      "treatments": [
+        {"product": "Mancozeb 75% WP", "amount": 2.5, "unit": "g_per_l", "interval_days": 10},
+        {"product": "Chlorothalonil 75% WP", "amount": 2.0, "unit": "g_per_l", "interval_days": 10}
+      ],
+      "cultural": {
+        "en": "Remove and burn infected lower leaves. Avoid watering from above and rotate crops.",
+        "hi": "संक्रमित निचली पत्तियाँ तोड़कर जला दें। ऊपर से सिंचाई न करें और फसल चक्र अपनाएँ।",
+        "kn": "ಸೋಂಕಿತ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ಕಿತ್ತು ಸುಟ್ಟುಹಾಕಿ. ಮೇಲಿನಿಂದ ನೀರು ಹಾಯಿಸಬೇಡಿ, ಬೆಳೆ ಬದಲಾವಣೆ ಮಾಡಿ.",
+        "mr": "बाधित खालची पाने काढून जाळा. वरून पाणी देऊ नका आणि पीक फेरपालट करा."
+      }
+    },
+    {
+      "id": "tomato_late_blight", "crop": "tomato", "label": "Tomato___Late_blight",
+      "name": {"en": "Late blight", "hi": "पछेती झुलसा (लेट ब्लाइट)", "kn": "ತಡ ಅಂಗಮಾರಿ", "mr": "उशिरा येणारा करपा"},
+      "symptoms": {
+        "en": "Large dark water-soaked patches on leaves and stems, white fuzzy growth underneath in humid weather, hard brown rot on fruit.",
+        "hi": "पत्तियों और तनों पर बड़े गहरे पानी जैसे धब्बे, नमी में नीचे सफेद फफूंद, फल पर कठोर भूरी सड़न।",
+        "kn": "ಎಲೆ ಮತ್ತು ಕಾಂಡದ ಮೇಲೆ ದೊಡ್ಡ ಕಪ್ಪು ನೀರಿನಂತಹ ಕಲೆಗಳು, ತೇವದಲ್ಲಿ ಕೆಳಗೆ ಬಿಳಿ ಶಿಲೀಂಧ್ರ, ಹಣ್ಣಿನ ಮೇಲೆ ಗಟ್ಟಿ ಕಂದು ಕೊಳೆ.",
+        "mr": "पाने व खोडावर मोठे गडद पाणथळ डाग, दमट हवेत खाली पांढरी बुरशी, फळांवर कडक तपकिरी कूज."
+      },
+      "keywords": {
+        "en": ["dark", "water", "soaked", "patches", "white", "fuzzy", "rot", "fruit"],
+        "hi": ["गहरे", "पानी", "सफेद", "फफूंद", "सड़न", "फल"],
+        "kn": ["ಕಪ್ಪು", "ನೀರು", "ಬಿಳಿ", "ಶಿಲೀಂಧ್ರ", "ಕೊಳೆ", "ಹಣ್ಣು"],
+        "mr": ["गडद", "पाणी", "पांढरी", "बुरशी", "कूज", "फळ"]
+      },
+      "treatments": [
+        {"product": "Metalaxyl 8% + Mancozeb 64% WP", "amount": 2.5, "unit": "g_per_l", "interval_days": 7},
+        {"product": "Cymoxanil 8% + Mancozeb 64% WP", "amount": 3.0, "unit": "g_per_l", "interval_days": 7}
+      ],
+      "cultural": {
+        "en": "Spray at the first sign; it spreads fast in cool wet weather. Remove badly infected plants.",
+        "hi": "पहला लक्षण दिखते ही छिड़काव करें; ठंडे गीले मौसम में यह तेजी से फैलता है। बहुत संक्रमित पौधे हटा दें।",
+        "kn": "ಮೊದಲ ಲಕ್ಷಣ ಕಂಡ ತಕ್ಷಣ ಸಿಂಪಡಿಸಿ; ತಂಪು ಮತ್ತು ತೇವದ ಹವೆಯಲ್ಲಿ ವೇಗವಾಗಿ ಹರಡುತ್ತದೆ. ತೀವ್ರ ಸೋಂಕಿತ ಗಿಡಗಳನ್ನು ತೆಗೆಯಿರಿ.",
+        "mr": "पहिले लक्षण दिसताच फवारा; थंड ओल्या हवामानात वेगाने पसरतो. जास्त बाधित झाडे काढून टाका."
+      }
+    },
+    {
+      "id": "tomato_leaf_curl", "crop": "tomato", "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "name": {"en": "Yellow leaf curl virus", "hi": "पत्ती मोड़क विषाणु (लीफ कर्ल)", "kn": "ಎಲೆ ಸುರುಳಿ ವೈರಸ್", "mr": "पर्णगुच्छ (लीफ कर्ल) विषाणू"},
+      "symptoms": {
+        "en": "Leaves curl upward and turn yellow, plant stunted, very few fruits. Spread by whiteflies.",
+        "hi": "पत्तियाँ ऊपर की ओर मुड़कर पीली हो जाती हैं, पौधा बौना, फल बहुत कम। सफेद मक्खी से फैलता है।",
+        "kn": "ಎಲೆಗಳು ಮೇಲ್ಮುಖವಾಗಿ ಸುರುಳಿಯಾಗಿ ಹಳದಿಯಾಗುತ್ತವೆ, ಗಿಡ ಕುಬ್ಜ, ಹಣ್ಣು ಬಹಳ ಕಡಿಮೆ. ಬಿಳಿ ನೊಣದಿಂದ ಹರಡುತ್ತದೆ.",
+        "mr": "पाने वर गुंडाळली जाऊन पिवळी पडतात, झाड खुजे, फळे फार कमी. पांढऱ्या माशीमुळे पसरतो."
+      },
+      "keywords": {
+        "en": ["curl", "curling", "yellow", "stunted", "whitefly", "small"],
+        "hi": ["मुड़", "पीली", "बौना", "सफेद", "मक्खी"],
+        "kn": ["ಸುರುಳಿ", "ಹಳದಿ", "ಕುಬ್ಜ", "ನೊಣ"],
+        "mr": ["गुंडाळ", "पिवळ", "खुजे", "माशी"]
+      },
+      "treatments": [
+        {"product": "Imidacloprid 17.8% SL (to control whitefly)", "amount": 0.3, "unit": "ml_per_l", "interval_days": 10},
+        {"product": "Neem oil 1500 ppm", "amount": 3.0, "unit": "ml_per_l", "interval_days": 7}
+      ],
+      "cultural": {
+        "en": "The virus has no cure: uproot and destroy infected plants. Use yellow sticky traps against whiteflies.",
+        "hi": "विषाणु का इलाज नहीं है: संक्रमित पौधे उखाड़कर नष्ट करें। सफेद मक्खी के लिए पीले चिपचिपे जाल लगाएँ।",
+        "kn": "ವೈರಸ್‌ಗೆ ಚಿಕಿತ್ಸೆ ಇಲ್ಲ: ಸೋಂಕಿತ ಗಿಡಗಳನ್ನು ಕಿತ್ತು ನಾಶಮಾಡಿ. ಬಿಳಿ ನೊಣಕ್ಕೆ ಹಳದಿ ಅಂಟು ಬಲೆಗಳನ್ನು ಬಳಸಿ.",
+        "mr": "विषाणूवर उपाय नाही: बाधित झाडे उपटून नष्ट करा. पांढऱ्या माशीसाठी पिवळे चिकट सापळे लावा."
+      }
+    },
+    {
+      "id": "potato_early_blight", "crop": "potato", "label": "Potato___Early_blight",
+      "name": {"en": "Early blight", "hi": "अगेती झुलसा (अर्ली ब्लाइट)", "kn": "ಆರಂಭಿಕ ಎಲೆ ಅಂಗಮಾರಿ", "mr": "लवकर येणारा करपा"},
+      "symptoms": {
+        "en": "Dark brown spots with rings on lower leaves, leaves turn yellow and dry from the bottom up.",
+        "hi": "निचली पत्तियों पर छल्लेदार गहरे भूरे धब्बे, पत्तियाँ नीचे से पीली होकर सूखती हैं।",
+        "kn": "ಕೆಳಗಿನ ಎಲೆಗಳ ಮೇಲೆ ಉಂಗುರದಂತಹ ಗಾಢ ಕಂದು ಚುಕ್ಕೆಗಳು, ಎಲೆಗಳು ಕೆಳಗಿನಿಂದ ಹಳದಿಯಾಗಿ ಒಣಗುತ್ತವೆ.",
+        "mr": "खालच्या पानांवर रिंगसारखे गडद तपकिरी डाग, पाने खालून पिवळी पडून सुकतात."
+      },
+      "keywords": {
+        "en": ["brown", "spots", "rings", "lower", "yellow", "dry"],
+        "hi": ["भूरे", "धब्बे", "छल्ले", "निचली", "पीली"],
+        "kn": ["ಕಂದು", "ಚುಕ್ಕೆ", "ಉಂಗುರ", "ಕೆಳಗಿನ", "ಹಳದಿ"],
+        "mr": ["तपकिरी", "डाग", "रिंग", "खालच्या", "पिवळ"]
+      },
+      "treatments": [
+        {"product": "Mancozeb 75% WP", "amount": 2.5, "unit": "g_per_l", "interval_days": 10},
+        {"product": "Chlorothalonil 75% WP", "amount": 2.0, "unit": "g_per_l", "interval_days": 10}
+      ],
+      "cultural": {
+        "en": "Use disease-free seed tubers, keep the field weed free and rotate crops.",
+        "hi": "रोगमुक्त बीज कंद लें, खेत खरपतवार मुक्त रखें और फसल चक्र अपनाएँ।",
+        "kn": "ರೋಗರಹಿತ ಬೀಜ ಗೆಡ್ಡೆಗಳನ್ನು ಬಳಸಿ, ಹೊಲವನ್ನು ಕಳೆಮುಕ್ತವಾಗಿಡಿ, ಬೆಳೆ ಬದಲಾವಣೆ ಮಾಡಿ.",
+        "mr": "रोगमुक्त बियाणे कंद वापरा, शेत तणमुक्त ठेवा आणि पीक फेरपालट करा."
+      }
+    },
+    {
+      "id": "potato_late_blight", "crop": "potato", "label": "Potato___Late_blight",
+      "name": {"en": "Late blight", "hi": "पछेती झुलसा (लेट ब्लाइट)", "kn": "ತಡ ಅಂಗಮಾರಿ", "mr": "उशिरा येणारा करपा"},
+      "symptoms": {
+        "en": "Water-soaked dark patches on leaves that spread fast, white mold under leaf in humid weather, tubers rot.",
+        "hi": "पत्तियों पर पानी जैसे गहरे धब्बे जो तेजी से फैलते हैं, नमी में नीचे सफेद फफूंद, कंद सड़ते हैं।",
+        "kn": "ಎಲೆಗಳ ಮೇಲೆ ನೀರಿನಂತಹ ಕಪ್ಪು ಕಲೆಗಳು ವೇಗವಾಗಿ ಹರಡುತ್ತವೆ, ತೇವದಲ್ಲಿ ಕೆಳಗೆ ಬಿಳಿ ಬೂಸ್ಟು, ಗೆಡ್ಡೆ ಕೊಳೆಯುತ್ತದೆ.",
+        "mr": "पानांवर पाणथळ गडद डाग वेगाने पसरतात, दमट हवेत खाली पांढरी बुरशी, कंद कुजतात."
+      },
+      "keywords": {
+        "en": ["dark", "water", "soaked", "patches", "white", "mold", "rot", "tuber"],
+        "hi": ["गहरे", "पानी", "सफेद", "फफूंद", "सड़", "कंद"],
+        "kn": ["ಕಪ್ಪು", "ನೀರು", "ಬಿಳಿ", "ಬೂಸ್ಟು", "ಕೊಳೆ", "ಗೆಡ್ಡೆ"],
+        "mr": ["गडद", "पाणी", "पांढरी", "बुरशी", "कुज", "कंद"]
+      },
+      "treatments": [
+        {"product": "Metalaxyl 8% + Mancozeb 64% WP", "amount": 2.5, "unit": "g_per_l", "interval_days": 7},
+        {"product": "Mancozeb 75% WP (preventive)", "amount": 2.5, "unit": "g_per_l", "interval_days": 7}
+      ],
+      "cultural": {
+        "en": "Spray at the first sign, especially in cool cloudy weather. Earth up ridges well to protect tubers.",
+        "hi": "पहला लक्षण दिखते ही छिड़काव करें, खासकर ठंडे बादल वाले मौसम में। कंदों को बचाने के लिए मेड़ों पर अच्छी मिट्टी चढ़ाएँ।",
+        "kn": "ಮೊದಲ ಲಕ್ಷಣ ಕಂಡ ತಕ್ಷಣ ಸಿಂಪಡಿಸಿ, ವಿಶೇಷವಾಗಿ ತಂಪು ಮೋಡದ ಹವೆಯಲ್ಲಿ. ಗೆಡ್ಡೆ ರಕ್ಷಿಸಲು ಮಣ್ಣನ್ನು ಚೆನ್ನಾಗಿ ಏರಿಸಿ.",
+        "mr": "पहिले लक्षण दिसताच फवारा, विशेषतः थंड ढगाळ हवेत. कंदांच्या संरक्षणासाठी सरीला भर द्या."
+      }
+    },
+    {
+      "id": "maize_common_rust", "crop": "maize", "label": "Corn_(maize)___Common_rust_",
+      "name": {"en": "Common rust", "hi": "सामान्य रतुआ (कॉमन रस्ट)", "kn": "ಸಾಮಾನ್ಯ ತುಕ್ಕು ರೋಗ", "mr": "तांबेरा (कॉमन रस्ट)"},
+      "symptoms": {
+        "en": "Small reddish-brown powdery bumps on both sides of the leaf; rubbing leaves rust-coloured powder on fingers.",
+        "hi": "पत्ती के दोनों ओर छोटे लाल-भूरे पाउडर जैसे उभार; छूने पर उंगलियों पर जंग जैसा चूर्ण लगता है।",
+        "kn": "ಎಲೆಯ ಎರಡೂ ಬದಿ ಸಣ್ಣ ಕೆಂಪು-ಕಂದು ಪುಡಿಯಂತಹ ಉಬ್ಬುಗಳು; ಮುಟ್ಟಿದರೆ ಬೆರಳಿಗೆ ತುಕ್ಕಿನ ಪುಡಿ ಅಂಟುತ್ತದೆ.",
+        "mr": "पानाच्या दोन्ही बाजूंना लहान लालसर-तपकिरी भुकटीसारखे फोड; स्पर्शाने बोटांना गंजासारखी भुकटी लागते."
+      },
+      "keywords": {
+        "en": ["rust", "powder", "powdery", "reddish", "pustules", "bumps"],
+        "hi": ["रतुआ", "जंग", "पाउडर", "लाल", "उभार"],
+        "kn": ["ತುಕ್ಕು", "ಪುಡಿ", "ಕೆಂಪು", "ಉಬ್ಬು"],
+        "mr": ["तांबेरा", "गंज", "भुकटी", "लालसर", "फोड"]
+      },
+      "treatments": [
+        {"product": "Propiconazole 25% EC", "amount": 1.0, "unit": "ml_per_l", "interval_days": 14},
+        {"product": "Mancozeb 75% WP", "amount": 2.5, "unit": "g_per_l", "interval_days": 10}
+      ],
+      "cultural": {
+        "en": "Grow resistant hybrids next season and avoid very late sowing.",
+        "hi": "अगले मौसम में प्रतिरोधी संकर किस्में लगाएँ और बहुत देर से बुवाई न करें।",
+        "kn": "ಮುಂದಿನ ಹಂಗಾಮಿನಲ್ಲಿ ರೋಗನಿರೋಧಕ ಹೈಬ್ರಿಡ್ ಬಳಸಿ, ತಡವಾಗಿ ಬಿತ್ತನೆ ಮಾಡಬೇಡಿ.",
+        "mr": "पुढील हंगामात रोगप्रतिकारक संकरित वाण लावा आणि खूप उशिरा पेरणी टाळा."
+      }
+    },
+    {
+      "id": "maize_northern_leaf_blight", "crop": "maize", "label": "Corn_(maize)___Northern_Leaf_Blight",
+      "name": {"en": "Northern leaf blight", "hi": "उत्तरी पत्ती झुलसा", "kn": "ಉತ್ತರ ಎಲೆ ಅಂಗಮಾರಿ", "mr": "पानांवरील करपा (नॉर्दर्न लीफ ब्लाइट)"},
+      "symptoms": {
+        "en": "Long cigar-shaped grey-green to tan lesions on leaves that join together and dry the leaf.",
+        "hi": "पत्तियों पर लंबे सिगार जैसे धूसर-हरे से भूरे घाव जो जुड़कर पत्ती को सुखा देते हैं।",
+        "kn": "ಎಲೆಗಳ ಮೇಲೆ ಉದ್ದನೆಯ ಸಿಗಾರ್ ಆಕಾರದ ಬೂದು-ಹಸಿರು ಅಥವಾ ಕಂದು ಕಲೆಗಳು, ಒಂದಾಗಿ ಎಲೆ ಒಣಗುತ್ತದೆ.",
+        "mr": "पानांवर लांब सिगारसारखे राखाडी-हिरवे ते तपकिरी डाग, एकत्र येऊन पान वाळते."
+      },
+      "keywords": {
+        "en": ["long", "cigar", "grey", "gray", "tan", "lesions", "dry"],
+        "hi": ["लंबे", "सिगार", "धूसर", "भूरे", "घाव", "सूख"],
+        "kn": ["ಉದ್ದ", "ಸಿಗಾರ್", "ಬೂದು", "ಕಂದು", "ಒಣಗ"],
+        "mr": ["लांब", "सिगार", "राखाडी", "तपकिरी", "वाळ"]
+      },
+      "treatments": [
+        {"product": "Mancozeb 75% WP", "amount": 2.5, "unit": "g_per_l", "interval_days": 10},
+        {"product": "Propiconazole 25% EC", "amount": 1.0, "unit": "ml_per_l", "interval_days": 14}
+      ],
+      "cultural": {
+        "en": "Remove crop residue after harvest and rotate with non-cereal crops.",
+        "hi": "कटाई के बाद फसल अवशेष हटाएँ और अनाज के अलावा दूसरी फसल के साथ चक्र अपनाएँ।",
+        "kn": "ಕೊಯ್ಲಿನ ನಂತರ ಬೆಳೆ ಉಳಿಕೆ ತೆಗೆಯಿರಿ, ಧಾನ್ಯೇತರ ಬೆಳೆಯೊಂದಿಗೆ ಬೆಳೆ ಬದಲಾವಣೆ ಮಾಡಿ.",
+        "mr": "कापणीनंतर पिकाचे अवशेष काढा आणि तृणधान्येतर पिकासोबत फेरपालट करा."
+      }
+    },
+    {
+      "id": "grape_black_rot", "crop": "grape", "label": "Grape___Black_rot",
+      "name": {"en": "Black rot", "hi": "काला सड़न (ब्लैक रॉट)", "kn": "ಕಪ್ಪು ಕೊಳೆ ರೋಗ", "mr": "काळी कूज (ब्लॅक रॉट)"},
+      "symptoms": {
+        "en": "Brown round spots with dark border on leaves; berries shrivel into hard black mummies.",
+        "hi": "पत्तियों पर गहरी किनारी वाले गोल भूरे धब्बे; अंगूर सिकुड़कर कठोर काले हो जाते हैं।",
+        "kn": "ಎಲೆಗಳ ಮೇಲೆ ಕಪ್ಪು ಅಂಚಿನ ದುಂಡಗಿನ ಕಂದು ಚುಕ್ಕೆಗಳು; ದ್ರಾಕ್ಷಿ ಕುಗ್ಗಿ ಗಟ್ಟಿ ಕಪ್ಪಾಗುತ್ತದೆ.",
+        "mr": "पानांवर गडद कडा असलेले गोल तपकिरी डाग; द्राक्षे सुकून कडक काळी होतात."
+      },
+      "keywords": {
+        "en": ["round", "brown", "border", "berries", "shrivel", "black", "mummies"],
+        "hi": ["गोल", "भूरे", "किनारी", "अंगूर", "सिकुड़", "काले"],
+        "kn": ["ದುಂಡ", "ಕಂದು", "ಅಂಚು", "ದ್ರಾಕ್ಷಿ", "ಕುಗ್ಗ", "ಕಪ್ಪು"],
+        "mr": ["गोल", "तपकिरी", "कडा", "द्राक्ष", "सुक", "काळी"]
+      },
+      "treatments": [
+        {"product": "Mancozeb 75% WP", "amount": 2.5, "unit": "g_per_l", "interval_days": 10},
+        {"product": "Hexaconazole 5% EC", "amount": 1.0, "unit": "ml_per_l", "interval_days": 14}
+      ],
+      "cultural": {
+        "en": "Remove and destroy mummified berries and infected leaves. Prune for good air flow.",
+        "hi": "सूखे काले अंगूर और संक्रमित पत्तियाँ हटाकर नष्ट करें। हवा के लिए अच्छी छंटाई करें।",
+        "kn": "ಒಣಗಿದ ದ್ರಾಕ್ಷಿ ಮತ್ತು ಸೋಂಕಿತ ಎಲೆಗಳನ್ನು ತೆಗೆದು ನಾಶಮಾಡಿ. ಗಾಳಿಯಾಡಲು ಸರಿಯಾಗಿ ಕತ್ತರಿಸಿ.",
+        "mr": "सुकलेली द्राक्षे व बाधित पाने काढून नष्ट करा. हवा खेळती राहण्यासाठी छाटणी करा."
+      }
+    },
+    {
+      "id": "pepper_bacterial_spot", "crop": "pepper", "label": "Pepper,_bell___Bacterial_spot",
+      "name": {"en": "Bacterial spot", "hi": "जीवाणु धब्बा (बैक्टीरियल स्पॉट)", "kn": "ಬ್ಯಾಕ್ಟೀರಿಯಲ್ ಚುಕ್ಕೆ ರೋಗ", "mr": "जिवाणूजन्य ठिपके (बॅक्टेरियल स्पॉट)"},
+      "symptoms": {
+        "en": "Small water-soaked spots turning dark brown with a yellow ring, leaves drop, rough scabby spots on fruit.",
+        "hi": "छोटे पानी जैसे धब्बे जो पीले घेरे के साथ गहरे भूरे हो जाते हैं, पत्तियाँ झड़ती हैं, फल पर खुरदरे धब्बे।",
+        "kn": "ಸಣ್ಣ ನೀರಿನಂತಹ ಚುಕ್ಕೆಗಳು ಹಳದಿ ಉಂಗುರದೊಂದಿಗೆ ಗಾಢ ಕಂದಾಗುತ್ತವೆ, ಎಲೆ ಉದುರುತ್ತವೆ, ಹಣ್ಣಿನ ಮೇಲೆ ಒರಟು ಕಲೆ.",
+        "mr": "लहान पाणथळ ठिपके पिवळ्या कडेसह गडद तपकिरी होतात, पाने गळतात, फळांवर खरबरीत डाग."
+      },
+      "keywords": {
+        "en": ["small", "spots", "water", "soaked", "yellow", "halo", "ring", "scabby", "rough"],
+        "hi": ["छोटे", "धब्बे", "पानी", "पीले", "घेरे", "खुरदरे"],
+        "kn": ["ಸಣ್ಣ", "ಚುಕ್ಕೆ", "ನೀರು", "ಹಳದಿ", "ಒರಟು"],
+        "mr": ["लहान", "ठिपके", "पाणथळ", "पिवळ", "खरबरीत"]
+      },
+      "treatments": [
+        {"product": "Copper oxychloride 50% WP", "amount": 3.0, "unit": "g_per_l", "interval_days": 10}
+      ],
+      "cultural": {
+        "en": "Use clean seed, avoid working in wet fields and do not water from above.",
+        "hi": "साफ बीज लें, गीले खेत में काम न करें और ऊपर से सिंचाई न करें।",
+        "kn": "ಶುದ್ಧ ಬೀಜ ಬಳಸಿ, ಒದ್ದೆ ಹೊಲದಲ್ಲಿ ಕೆಲಸ ಮಾಡಬೇಡಿ, ಮೇಲಿನಿಂದ ನೀರು ಹಾಯಿಸಬೇಡಿ.",
+        "mr": "स्वच्छ बियाणे वापरा, ओल्या शेतात काम टाळा आणि वरून पाणी देऊ नका."
+      }
+    }
+  ]
+}
